@@ -1,1 +1,1 @@
-[Video]('resources/video.lskdjf')
+('resources/video.mov')
